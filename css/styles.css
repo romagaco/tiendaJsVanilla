@@ -1,0 +1,311 @@
+/* ============================================= */
+/* 1. Estilos del Encabezado (Header) */
+/* ============================================= */
+
+header {
+    background-color: #ffffff; /* Fondo blanco */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Sombra suave para que destaque */
+    padding: 10px 0;
+    position: sticky; /* Fija el header en la parte superior al hacer scroll */
+    top: 0;
+    z-index: 1000; /* Asegura que esté por encima de otros elementos */
+}
+
+/* ============================================= */
+/* 2. Estilos de la Barra de Navegación (Nav) */
+/* ============================================= */
+
+nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between; /* Espacia el logo del resto de los enlaces */
+    align-items: center; /* Centra los elementos verticalmente */
+}
+
+/* Estilo del Logo */
+nav > a img {
+    height: 40px; /* Tamaño del logo */
+    vertical-align: middle;
+}
+
+/* Contenedor de Enlaces y Carrito */
+nav > div {
+    display: flex;
+    align-items: center;
+    gap: 30px; /* Espacio entre las categorías y el carrito */
+}
+
+/* Estilos de las Categorías (MTB y Ruta) */
+nav > div a {
+    color: #333;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 5px 0;
+    transition: color 0.2s;
+}
+
+nav > div a:hover {
+    color: #007bff; /* Color de acento al pasar el ratón */
+}
+
+/* ============================================= */
+/* 3. Estilos del Carrito de Compras */
+/* ============================================= */
+
+/* Contenedor del carrito (ícono y contador) */
+nav > div a:last-child {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #333;
+    position: relative;
+    padding: 0;
+}
+
+/* Ícono del carrito */
+nav > div a:last-child img {
+    height: 24px;
+    width: 24px;
+}
+
+/* Contador de artículos en el carrito */
+#cuenta-carrito {
+    background-color: #ff4500; /* Color llamativo para notificaciones */
+    color: white;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 2px 6px;
+    line-height: 1;
+    /* Posicionamiento flotante sobre el icono */
+    position: absolute; 
+    top: -5px; 
+    right: -10px; 
+}
+
+/* ============================================= */
+/* 4. Estilos para la Vista de Productos (main) */
+/* ============================================= */
+
+main {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ============================================= */
+/* 1. Base y Estructura General del Footer */
+/* ============================================= */
+
+.site-footer {
+    /* Fondo oscuro para contraste, puedes ajustar el color */
+    background-color: #232f3e; 
+    color: #ffffff;
+    padding: 40px 20px 20px;
+    font-size: 14px;
+    line-height: 1.6;
+    /* Asegura que ocupe todo el ancho */
+    width: 100%; 
+}
+
+/* Contenedor principal para las columnas */
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    /* Distribuye las columnas uniformemente */
+    justify-content: space-between; 
+    flex-wrap: wrap; /* Permite que las columnas salten en móviles */
+    padding-bottom: 30px;
+    border-bottom: 1px solid #3a4759;
+}
+
+/* ============================================= */
+/* 2. Estilos de las Columnas y Títulos */
+/* ============================================= */
+
+.footer-column {
+    /* Define el ancho base para 4 columnas */
+    width: 25%; 
+    min-width: 200px; /* Ancho mínimo para evitar que se colapsen mucho */
+    padding: 10px 15px;
+    box-sizing: border-box;
+}
+
+/* Títulos de las secciones */
+.footer-column h4 {
+    font-size: 16px;
+    color: #ffd700; /* Color de acento */
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+/* ============================================= */
+/* 3. Estilos de Navegación (Enlaces) */
+/* ============================================= */
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-column li {
+    margin-bottom: 8px;
+}
+
+.footer-column a {
+    color: #cccccc;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-column a:hover {
+    color: #ffd700; /* Cambio de color al pasar el ratón */
+    text-decoration: underline;
+}
+
+/* ============================================= */
+/* 4. Newsletter y Redes Sociales */
+/* ============================================= */
+
+.newsletter-form {
+    display: flex;
+    margin-bottom: 15px;
+}
+
+.newsletter-form input[type="email"] {
+    padding: 8px 10px;
+    border: none;
+    border-radius: 3px 0 0 3px;
+    flex-grow: 1; /* Ocupa el espacio restante */
+    min-width: 0;
+}
+
+.newsletter-form button {
+    background-color: #f7a300;
+    color: #232f3e;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    border-radius: 0 3px 3px 0;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.newsletter-form button:hover {
+    background-color: #ffb74d;
+}
+
+/* Íconos sociales */
+.social-title {
+    margin-top: 20px;
+}
+
+.social-icons a {
+    display: inline-block;
+    color: #ffffff;
+    font-size: 20px;
+    margin-right: 15px;
+    /* Añade espacio si usas íconos reales */
+    width: 30px; 
+    height: 30px;
+    line-height: 30px;
+    text-align: center;
+    border: 1px solid #cccccc;
+    border-radius: 50%;
+    transition: background-color 0.2s;
+}
+
+.social-icons a:hover {
+    background-color: #ffd700;
+    color: #232f3e;
+}
+
+/* ============================================= */
+/* 5. Barra Inferior y Copyright */
+/* ============================================= */
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 15px auto 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.payment-methods {
+    /* Placeholder para los iconos de pago */
+    display: flex;
+    gap: 10px;
+    /* Si tienes imágenes de pago, puedes estilizarlas aquí */
+    min-height: 25px; 
+}
+
+.copyright {
+    color: #999999;
+    margin: 10px 0;
+}
+
+
+/* ============================================= */
+/* 6. Adaptabilidad (Media Queries) */
+/* ============================================= */
+
+/* Tablet y dispositivos medianos */
+@media (max-width: 900px) {
+    .footer-container {
+        justify-content: space-around;
+    }
+    .footer-column {
+        width: 45%; /* Dos columnas por fila */
+        margin-bottom: 20px;
+    }
+}
+
+/* Móvil */
+@media (max-width: 550px) {
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .footer-column {
+        width: 100%; /* Una columna por fila */
+        min-width: unset;
+        padding: 10px 0;
+    }
+    .footer-bottom {
+        justify-content: center;
+        flex-direction: column;
+    }
+    .newsletter-form {
+        justify-content: center;
+    }
+}
