@@ -6,22 +6,113 @@
   <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
-  <link rel="stylesheet"  href="styles.css">
+  <link rel="stylesheet"  href="css/styles.css">
+  <link rel="stylesheet"  href="css/cart.css">
 </head>
 <body>
+   
     <header>
       <nav>
-        <a href="./index.html"><img src="./img/logo.png" alt="Logo"></a>
+        <a href="./index.html"><img src="./img/logo.svg" alt="Logo"></a>
         <div>
           <a href="#">MTB</a>
           <a href="#">Ruta</a>
-          <a href="#"><img src="./img/icons/shoppingCart.png" alt="Sc"><span id="cuenta-carrito">0</span></a>
+          <a href="cart.html"><img src="./img/icons/cart.svg" alt="Sc"><span id="cuenta-carrito">0</span></a>
         </div>
       </nav>
     </header>
-    <main></main>
-    <footer></footer>
+    <main>
+      <h1>Carrito</h1>
+      <p id="carrito-vacio">!Upss¡ no hay productos en el carrito<a href="./index.html">Agregar productos</a></p>
+      <section id="productos-container"></section>
+      <section id="totales">
+        <p>Unidades totales: <span id="unidades">0</span></p>
+        <p>Total:  Q<spa id="precio">0</spa></p>
+        <button disable>Comprar</button>
+        <button id="reiniciar">Borrar todo</button>
+      </section>
+    </main>
 
+  <footer class="site-footer">
+    
+      <div class="footer-container">
+          
+          <div class="footer-column">
+              <h4>Atención al Cliente</h4>
+              <nav>
+                  <ul>
+                      <li><a href="#">Centro de Ayuda</a></li>
+                      <li><a href="#">Contáctanos</a></li>
+                      <li><a href="#">Rastrear mi Pedido</a></li>
+                      <li><a href="#">Devoluciones y Reembolsos</a></li>
+                      <li><a href="#">Preguntas Frecuentes (FAQ)</a></li>
+                  </ul>
+              </nav>
+          </div>
+          
+          <div class="footer-column">
+              <h4>Nuestra Empresa</h4>
+              <nav>
+                  <ul>
+                      <li><a href="#">Sobre Nosotros</a></li>
+                      <li><a href="#">Nuestras Tiendas</a></li>
+                      <li><a href="#">Trabaja con Nosotros</a></li>
+                      <li><a href="#">Términos y Condiciones</a></li>
+                      <li><a href="#">Política de Privacidad</a></li>
+                  </ul>
+              </nav>
+          </div>
+          
+          <div class="footer-column">
+              <h4>Mi Cuenta</h4>
+              <nav>
+                  <ul>
+                      <li><a href="#">Iniciar Sesión</a></li>
+                      <li><a href="#">Registrarse</a></li>
+                      <li><a href="#">Mis Pedidos</a></li>
+                      <li><a href="#">Lista de Deseos</a></li>
+                  </ul>
+              </nav>
+          </div>
+          
+          <div class="footer-column">
+              <h4>Suscríbete a Nuestro Newsletter</h4>
+              <p>Recibe ofertas exclusivas y novedades en tu email.</p>
+              
+              <form class="newsletter-form">
+                  <input type="email" placeholder="tu.email@ejemplo.com" aria-label="Tu email" required>
+                  <button type="submit" aria-label="Suscribir">Suscribir</button>
+              </form>
+              
+              <h4 class="social-title">Síguenos</h4>
+              <div class="social-icons">
+                  <a href="#" target="_blank" aria-label="Facebook">
+                      </a>
+                  <a href="#" target="_blank" aria-label="Instagram">
+                      </a>
+                  <a href="#" target="_blank" aria-label="Twitter/X">
+                      </a>
+              </div>
+          </div>
+          
+      </div>
+      
+      <div class="footer-bottom">
+          
+          <div class="payment-methods">
+              </div>
+
+          <p class="copyright">
+              &copy; 2025 MixcoOfertas. Todos los derechos reservados.
+          </p>
+          
+      </div>
+    
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cartService.js"></script>
+  <script src="js/cartServiceCart.js"></script>
 </body>
 </html>
 
